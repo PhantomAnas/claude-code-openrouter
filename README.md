@@ -1,5 +1,9 @@
 # Claude Code on OpenRouter (free models), for Windows
 
+> ⚠️ **Known issue (fix planned):** VS Code remembers which profile a folder was opened in. After you use **Open with OpenClaude** on a folder, opening that same folder the normal way ("Open with Code", `code .`) can bring it up in the **OpenRouter** profile again, so Claude Code runs on OpenRouter instead of your normal login. New windows opened from an OpenRouter window can also inherit the profile.
+> **Workaround:** open it with `code --profile Default "<folder>"`, or in VS Code pick ⚙ (Manage) → Profiles → **Default**.
+> A future version will use a fully separate VS Code instance (`--user-data-dir` / `--extensions-dir`) instead of a profile, which removes this problem.
+
 Use the **Claude Code VS Code extension** with **free OpenRouter models**, in its own VS Code profile, while your normal Claude Code (Pro/Max login) keeps working.
 
 - 🖱️ Right-click any folder, choose **Open with OpenClaude**, and VS Code opens with Claude Code running on OpenRouter
